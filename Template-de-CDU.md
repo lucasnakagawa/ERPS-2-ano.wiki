@@ -19,7 +19,15 @@
 3. (Passo 3)
 
 ## FLUXO ALTERNATIVOS
+**(Fluxo alternativo)**
+1. (Passo 1)
+2. (Passo 2)
+3. (Passo 3)
 
 ## ESTRUTURA DE DADOS
+**(Estrutura)**
+1. (Campo 1)
+2. (Campo 2)
+3. (Campo 3)
 
 ## REGRAS DE NEGÓCIO
