@@ -1,18 +1,14 @@
-# Descrição de requisitos para sistema acadêmico
+# TÍTULO
 
 ## NOME
-Lucas Ryuichi Martinez Nakagawa
+
 
 ## DESCRIÇÃO
 (Descrição)
 
 ## ATORES
-1. Funcionário da secretaria
-2. Funcionário do departamento
-3. Gerência financeira
-4. Caixa
-5. Professor
-6. Aluno
+1. (ATOR 1)
+2. (ATOR 2)
 
 ## PRÉ-CONDIÇÕES
 1. (Pré-condições 1)
