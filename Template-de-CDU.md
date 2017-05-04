@@ -7,8 +7,12 @@
 (Descrição)
 
 ## ATORES
-1. (Ator 1)
-2. (Ator 2)
+1. Funcionário da secretaria
+2. Funcionário do departamento
+3. Gerência financeira
+4. Caixa
+5. Professor
+6. Aluno
 
 ## PRÉ-CONDIÇÕES
 1. (Pré-condições 1)
