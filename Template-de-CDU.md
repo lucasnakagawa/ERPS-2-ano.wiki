@@ -1,7 +1,7 @@
-# TÍTULO
+# Descrição de requisitos para sistema acadêmico
 
 ## NOME
-(Nome)
+Lucas Ryuichi Martinez Nakagawa
 
 ## DESCRIÇÃO
 (Descrição)
