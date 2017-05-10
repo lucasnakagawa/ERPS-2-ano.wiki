@@ -23,8 +23,7 @@ Sistema valida regra de negócio RN1
 Sistema exibe mensagem "Já existe turma com o mesmo nome"
 
 # ESTRUTURA DE DADOS
-
-# TURMA
+TURMA
 - NOME
 - TURNO
 - CURSO
