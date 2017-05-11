@@ -19,7 +19,7 @@ O funcionário da secretaria do colégio mantêm o cadastro de alunos.
 
 # FLUXO ALTERNATIVOS
 ****(Fluxo alternativo)****
-- Gerar as mensalidades do aluno para o ano todo
+1. (Passo 1)
 2. (Passo 2)
 3. (Passo 3)
 
