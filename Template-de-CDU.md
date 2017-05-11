@@ -3,32 +3,32 @@
 ## NOME
 
 
-## DESCRIÇÃO
+# DESCRIÇÃO
 (Descrição)
 
-## ATORES
+# ATORES
 1. (ATOR 1)
 2. (ATOR 2)
 
-## PRÉ-CONDIÇÕES
+# PRÉ-CONDIÇÕES
 1. (Pré-condições 1)
 
-## FLUXO BÁSICO
+# FLUXO BÁSICO
 1. (Passo 1)
 2. (Passo 2)
 3. (Passo 3)
 
-## FLUXO ALTERNATIVOS
+# FLUXO ALTERNATIVOS
 ****(Fluxo alternativo)****
 1. (Passo 1)
 2. (Passo 2)
 3. (Passo 3)
 
-## ESTRUTURA DE DADOS
+# ESTRUTURA DE DADOS
 ****(Estrutura)****
 1. (Campo 1)
 2. (Campo 2)
 3. (Campo 3)
 
-## REGRAS DE NEGÓCIO
+# REGRAS DE NEGÓCIO
 (RN1) (Regra de negócio 1)
