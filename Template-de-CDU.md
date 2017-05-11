@@ -13,7 +13,7 @@
 # PRÉ-CONDIÇÕES
 1. (Pré-condições 1)
 
-# FLUXO BÁSICO
+# FLUXO PRINCIPAL
 1. (Passo 1)
 2. (Passo 2)
 3. (Passo 3)
