@@ -5,8 +5,8 @@ Efetuar o cadastro de turmas no sistema
 Secretária
 
 # PRÉ-CONDIÇÕES
-Cadastro de curso
-Cadastro de disciplina
+- Cadastro de curso
+- Cadastro de disciplina
 
 # FLUXO PRINCIPAL
 1. Usuário acessa o cadastro de turmas
