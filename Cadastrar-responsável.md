@@ -1,17 +1,20 @@
 # DESCRIÇÃO
-(Descrição)
+Efetuar o cadastro de responsável no sistema
 
 # ATORES
-1. (ATOR 1)
-2. (ATOR 2)
+Secretária
 
 # PRÉ-CONDIÇÕES
-1. (Pré-condições 1)
+- Cadastro de aluno
 
 # FLUXO PRINCIPAL
-1. (Passo 1)
-2. (Passo 2)
-3. (Passo 3)
+1. Usuário acessa o cadastro de responsáveis
+2. Sistema exibe os responsáveis já cadastrados (exibir todos os campos do cadastro)
+3. Usuário seleciona opção "INCLUIR"
+4. Sistema exibe a tela de cadastro de responsáveis, com os seguintes campos: NOME DO RESPONSÁVEL, NOME DO DEPENDENTE
+5. Usuário preenche todos os campos e clica em "SALVAR"
+6. Sistema valida as informações de acordo com as regras: RN1, RN2
+7. Sistema exibe mensagem de sucesso "Turma salva com sucesso"
 
 # FLUXO ALTERNATIVOS
 ****(Fluxo alternativo)****
