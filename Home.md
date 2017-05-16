@@ -6,7 +6,7 @@
 - Cadastrar professor
 - Cadastrar aluno
 - Cadastrar responsável
-- Cadastrar turma
+- [Cadastrar turma](https://github.com/lucasnakagawa/ERPS-2-ano/wiki/Cadastrar-Turma)
 
 ## Acadêmico
 - Enturmar aluno
