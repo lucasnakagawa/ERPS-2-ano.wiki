@@ -1,5 +1,5 @@
 # DESCRIÇÃO
-Efetuar o cadastro de turmas no sistema
+Efetuar o cadastro de prefessores no sistema
 
 # ATORES
 Secretária
