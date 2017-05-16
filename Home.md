@@ -18,18 +18,18 @@
 - [Agendar avaliação](https://github.com/lucasnakagawa/ERPS-2-ano/wiki/Agendar-avalia%C3%A7%C3%A3o)
 
 ## Financeiro
-- [Gerar mensalidade]
-- [Imprimir carnê]
-- [Enviar carnê por e-mail]
-- [Consolidar extrato bancário]
-- [Cancelar mensalidade]
-- [Efetuar pagamento de mensalidade]
-- [Imprimir recibo de pagamento]
-- [Negociar mensalidade em atraso]
-- [Consultar extrato financeiro]
+- [Gerar mensalidade](https://github.com/lucasnakagawa/ERPS-2-ano/wiki/Gerar-mensalidade)
+- [Imprimir carnê](https://github.com/lucasnakagawa/ERPS-2-ano/wiki/Imprimir-carn%C3%AA)
+- [Enviar carnê por e-mail](https://github.com/lucasnakagawa/ERPS-2-ano/wiki/Enviar-carn%C3%AA-por-email)
+- [Consolidar extrato bancário](https://github.com/lucasnakagawa/ERPS-2-ano/wiki/Consolidar-extrato-banc%C3%A1rio)
+- [Cancelar mensalidade](https://github.com/lucasnakagawa/ERPS-2-ano/wiki/Cancelar-mensalidade)
+- [Efetuar pagamento de mensalidade](https://github.com/lucasnakagawa/ERPS-2-ano/wiki/Efetuar-pagamento-de-mensalidade)
+- [Imprimir recibo de pagamento](https://github.com/lucasnakagawa/ERPS-2-ano/wiki/Imprimir-recibo-de-pagamento)
+- [Negociar mensalidade em atraso](https://github.com/lucasnakagawa/ERPS-2-ano/wiki/Negociar-mensalidade-em-atraso)
+- [Consultar extrato financeiro](https://github.com/lucasnakagawa/ERPS-2-ano/wiki/Consultar-extrato-financeiro)
 
 ## Relatórios
-- [Ficha financeira do aluno]
-- [Ficha acadêmica do aluno]
-- [Relação de alunos por turma]
-- [Extrato financeiro de mensalidades]
+- [Ficha financeira do aluno](https://github.com/lucasnakagawa/ERPS-2-ano/wiki/Ficha-financeira-do-aluno)
+- [Ficha acadêmica do aluno](https://github.com/lucasnakagawa/ERPS-2-ano/wiki/Ficha-acad%C3%AAmica-do-aluno)
+- [Relação de alunos por turma](https://github.com/lucasnakagawa/ERPS-2-ano/wiki/Rela%C3%A7%C3%A3o-de-alunos-por-turma)
+- [Extrato financeiro de mensalidades](https://github.com/lucasnakagawa/ERPS-2-ano/wiki/Extrato-financeiro-de-mensalidades)
