@@ -1,7 +1,0 @@
-## Cadastros
-
-## Acadêmico
-
-## Financeiro
-
-## Relatório
