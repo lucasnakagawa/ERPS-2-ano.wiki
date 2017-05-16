@@ -1,5 +1,5 @@
 # DESCRIÇÃO
-Efetuar cadastro de disciplina no sistema
+Efetuar cadastro de disciplinas no sistema
 
 # ATORES
 Secretária
