@@ -5,8 +5,8 @@ Efetuar cadastro de disciplinas no sistema
 Secretária
 
 # PRÉ-CONDIÇÕES
-- Professor
-- Turma
+- Cadastro de professor
+- Cadastro de turma
 
 # FLUXO PRINCIPAL
 1. Usuário acessa o cadastro de disciplina
