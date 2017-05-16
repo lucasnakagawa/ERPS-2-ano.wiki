@@ -12,7 +12,7 @@ Secretária
 1. Usuário acessa o cadastro de turmas
 2. Sistema exibe as turmas já cadastradas (exibir todos os campos do cadastro)
 3. Usuário seleciona opção "INCLUIR"
-4. Sistema exibe a tela de cadastro de turmas, com os seguintes campos: NOME, TURNO, CURSO, ANO, DISCIPLINA
+4. Sistema exibe a tela de cadastro de turmas, com os seguintes campos: NOME, TURNO, ANO, DISCIPLINA
 5. Usuário preenche todos os campos e clica em "SALVAR"
 6. Sistema valida as informações de acordo com as regras: RN1, RN2
 7. Sistema exibe mensagem de sucesso "Turma salva com sucesso"
