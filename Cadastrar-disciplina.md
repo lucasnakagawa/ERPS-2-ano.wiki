@@ -9,9 +9,12 @@ Secretária
 - Turma
 
 # FLUXO PRINCIPAL
-1. (Passo 1)
-2. (Passo 2)
-3. (Passo 3)
+1. Usuário acessa o cadastro de disciplina
+2. Sistema exibe as disciplinas já cadastradas (exibir todos os campos do cadastro)
+3. Usuário seleciona opção "INCLUIR"
+4. Sistema exibe a tela de cadastro de disciplinas, com os seguintes campos: NOME, SIGLA
+5. Usuário preenche todos os campos e clica em "SALVAR"
+6. Sistema exibe mensagem de sucesso "Disciplina salva com sucesso"
 
 # FLUXO ALTERNATIVOS
 ****(Fluxo alternativo)****
