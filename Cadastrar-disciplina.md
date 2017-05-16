@@ -5,7 +5,8 @@ Efetuar cadastro de disciplina no sistema
 Secretária
 
 # PRÉ-CONDIÇÕES
-1. (Pré-condições 1)
+- Professor
+- Turma
 
 # FLUXO PRINCIPAL
 1. (Passo 1)
