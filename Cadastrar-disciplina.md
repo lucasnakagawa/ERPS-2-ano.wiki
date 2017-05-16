@@ -1,9 +1,8 @@
 # DESCRIÇÃO
-(Descrição)
+Efetuar cadastro de disciplina no sistema
 
 # ATORES
-1. (ATOR 1)
-2. (ATOR 2)
+Secretária
 
 # PRÉ-CONDIÇÕES
 1. (Pré-condições 1)
