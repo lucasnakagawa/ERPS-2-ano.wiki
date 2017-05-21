@@ -23,10 +23,11 @@ Secretária
 3. (Passo 3)
 
 # ESTRUTURA DE DADOS
-****(Estrutura)****
-1. (Campo 1)
-2. (Campo 2)
-3. (Campo 3)
+- NOME
+- TURNO 
+- ANO
+- DISCIPLINA
 
 # REGRAS DE NEGÓCIO
-(RN1) (Regra de negócio 1)
+(RN1) Validar o nome do aluno
+- O sistema não deve permitir o cadastro de aluno com os dados já existente
