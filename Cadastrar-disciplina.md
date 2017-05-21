@@ -14,7 +14,8 @@ Secretária
 3. Usuário seleciona opção "INCLUIR"
 4. Sistema exibe a tela de cadastro de disciplinas, com os seguintes campos: NOME, SIGLA
 5. Usuário preenche todos os campos e clica em "SALVAR"
-6. Sistema exibe mensagem de sucesso "Disciplina salva com sucesso"
+6. Sistema valida as informações de acordo com as regras: 
+7. Sistema exibe mensagem de sucesso "Disciplina salva com sucesso"
 
 # FLUXO ALTERNATIVOS
 ****(Fluxo alternativo)****
