@@ -23,7 +23,6 @@ Secretária
 - Sistema exibe mensagem "Já existe disciplina com o mesmo nome"
 
 # ESTRUTURA DE DADOS
-****(Estrutura)****
 - NOME
 - SIGLA
 
