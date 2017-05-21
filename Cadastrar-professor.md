@@ -18,9 +18,9 @@ Secretária
 7. Sistema exibe mensagem de sucesso "Turma salva com sucesso"
 
 # FLUXO ALTERNATIVOS
-Nome do professor duplicado
-Sistema valida regra de negócio RN1
-Sistema exibe mensagem "Já existe professor com o mesmo dados"
+- Nome do professor duplicado
+- Sistema valida regra de negócio RN1
+- Sistema exibe mensagem "Já existe professor com o mesmo dados"
 
 # ESTRUTURA DE DADOS
 - NOME
