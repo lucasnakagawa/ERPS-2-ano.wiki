@@ -14,20 +14,19 @@ Secretária
 3. Usuário seleciona opção "INCLUIR"
 4. Sistema exibe a tela de cadastro de disciplinas, com os seguintes campos: NOME, SIGLA
 5. Usuário preenche todos os campos e clica em "SALVAR"
-6. Sistema valida as informações de acordo com as regras: 
+6. Sistema valida as informações de acordo com as regras: RN1
 7. Sistema exibe mensagem de sucesso "Disciplina salva com sucesso"
 
 # FLUXO ALTERNATIVOS
-****(Fluxo alternativo)****
-1. (Passo 1)
-2. (Passo 2)
-3. (Passo 3)
+- Nome da disciplina duplicado
+- Sistema valida regra de negócio RN1
+- Sistema exibe mensagem "Já existe disciplina com o mesmo nome"
 
 # ESTRUTURA DE DADOS
 ****(Estrutura)****
-1. (Campo 1)
-2. (Campo 2)
-3. (Campo 3)
+- NOME
+- SIGLA
 
 # REGRAS DE NEGÓCIO
-(RN1) (Regra de negócio 1)
+(RN1) Validar o nome da disciplina
+- O sistema não deve permitir o cadastro de disciplina com um nome já existente
