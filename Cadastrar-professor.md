@@ -1,5 +1,5 @@
 # DESCRIÇÃO
-Efetuar o cadastro de prefessores no sistema
+Efetuar o cadastro de professores no sistema
 
 # ATORES
 Secretária
@@ -14,20 +14,20 @@ Secretária
 3. Usuário seleciona opção "INCLUIR"
 4. Sistema exibe a tela de cadastro de professores, com os seguintes campos: NOME, TURNOS, ANO, DISCIPLINA
 5. Usuário preenche todos os campos e clica em "SALVAR"
-6. Sistema valida as informações de acordo com as regras: 
+6. Sistema valida as informações de acordo com as regras: RN1
 7. Sistema exibe mensagem de sucesso "Turma salva com sucesso"
 
 # FLUXO ALTERNATIVOS
-****(Fluxo alternativo)****
-1. (Passo 1)
-2. (Passo 2)
-3. (Passo 3)
+Nome do professor duplicado
+Sistema valida regra de negócio RN1
+Sistema exibe mensagem "Já existe professor com o mesmo dados"
 
 # ESTRUTURA DE DADOS
-****(Estrutura)****
-1. (Campo 1)
-2. (Campo 2)
-3. (Campo 3)
+- NOME
+- TURNOS 
+- ANO 
+- DISCIPLINA
 
 # REGRAS DE NEGÓCIO
-(RN1) (Regra de negócio 1)
+(RN1) Validar o nome do professor
+- O sistema não deve permitir o cadastro de professor com os dados já existente
