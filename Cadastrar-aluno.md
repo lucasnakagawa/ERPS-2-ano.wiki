@@ -17,10 +17,10 @@ Secretária
 7. Sistema exibe mensagem de sucesso "Turma salva com sucesso"
 # FLUXO ALTERNATIVOS
 
-****(Fluxo alternativo)****
-1. (Passo 1)
-2. (Passo 2)
-3. (Passo 3)
+# FLUXO ALTERNATIVO
+- Nome do aluno duplicado
+- Sistema valida regra de negócio RN1
+- Sistema exibe mensagem "Já existe aluno com os mesmos dados"
 
 # ESTRUTURA DE DADOS
 - NOME
