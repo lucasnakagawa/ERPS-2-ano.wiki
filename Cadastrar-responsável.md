@@ -23,10 +23,9 @@ Secretária
 3. (Passo 3)
 
 # ESTRUTURA DE DADOS
-****(Estrutura)****
-1. (Campo 1)
-2. (Campo 2)
-3. (Campo 3)
+- NOME DO RESPONSÁVEL
+- NOME DO DEPENDENTE
 
 # REGRAS DE NEGÓCIO
-(RN1) (Regra de negócio 1)
+(RN1) Validar o nome do responsável
+- O sistema não deve permitir o cadastro de responsável com os dados já existente
