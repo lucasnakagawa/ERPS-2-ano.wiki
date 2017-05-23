@@ -29,5 +29,5 @@ Secretária
 - DISCIPLINA
 
 # REGRAS DE NEGÓCIO
-(RN1) Validar o nome do professor
+(RN1) Validar os dados do professor
 - O sistema não deve permitir o cadastro de professor com os dados já existente
