@@ -13,7 +13,7 @@ Secretária
 3. Usuário seleciona opção "INCLUIR"
 4. Sistema exibe a tela de cadastro de alunos, com os seguintes campos: NOME, TURNO, ANO, DISCIPLINA
 5. Usuário preenche todos os campos e clica em "SALVAR"
-6. Sistema valida as informações de acordo com as regras:
+6. Sistema valida as informações de acordo com as regra RN1
 7. Sistema exibe mensagem de sucesso "Turma salva com sucesso"
 
 # FLUXO ALTERNATIVO
@@ -28,5 +28,5 @@ Secretária
 - DISCIPLINA
 
 # REGRAS DE NEGÓCIO
-(RN1) Validar o nome do aluno
+(RN1) Validar os dados do aluno
 - O sistema não deve permitir o cadastro de aluno com os dados já existente
