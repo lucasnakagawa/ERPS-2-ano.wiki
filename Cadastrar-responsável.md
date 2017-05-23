@@ -13,7 +13,7 @@ Secretária
 3. Usuário seleciona opção "INCLUIR"
 4. Sistema exibe a tela de cadastro de responsáveis, com os seguintes campos: NOME DO RESPONSÁVEL, NOME DO DEPENDENTE
 5. Usuário preenche todos os campos e clica em "SALVAR"
-6. Sistema valida as informações de acordo com as regras:
+6. Sistema valida as informações de acordo com as regra RN1
 7. Sistema exibe mensagem de sucesso "Turma salva com sucesso"
 
 # FLUXO ALTERNATIVOS
@@ -26,5 +26,5 @@ Secretária
 - NOME DO DEPENDENTE
 
 # REGRAS DE NEGÓCIO
-(RN1) Validar o nome do responsável
+(RN1) Validar os dados do responsável
 - O sistema não deve permitir o cadastro de responsável com os dados já existente
