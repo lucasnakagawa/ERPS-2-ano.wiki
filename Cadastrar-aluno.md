@@ -15,7 +15,6 @@ Secretária
 5. Usuário preenche todos os campos e clica em "SALVAR"
 6. Sistema valida as informações de acordo com as regras:
 7. Sistema exibe mensagem de sucesso "Turma salva com sucesso"
-# FLUXO ALTERNATIVOS
 
 # FLUXO ALTERNATIVO
 - Nome do aluno duplicado
