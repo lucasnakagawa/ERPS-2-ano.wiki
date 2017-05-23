@@ -1,5 +1,5 @@
 # DESCRIÇÃO
-Efetuar o cadastro de responsável no sistema
+Efetuar o cadastro de responsáveis no sistema
 
 # ATORES
 Secretária
