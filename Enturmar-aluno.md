@@ -9,8 +9,8 @@ Efetua inclusão de um aluno
 2. [Cadastrar turma](https://github.com/lucasnakagawa/ERPS-2-ano/wiki/Cadastrar-Turma)
 
 # FLUXO PRINCIPAL
-1. (Passo 1)
-2. (Passo 2)
+1. Usuário acessa a tela de enturmação
+2. Sistema mostra a seleção de turmas (apenas do ano letivo atual)
 3. (Passo 3)
 
 # FLUXO ALTERNATIVOS
