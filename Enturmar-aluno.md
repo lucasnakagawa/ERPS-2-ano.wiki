@@ -1,12 +1,12 @@
 # DESCRIÇÃO
-(Descrição)
+Efetua inclusão de um aluno
 
 # ATORES
-1. (ATOR 1)
-2. (ATOR 2)
+1. Funcionário de secretaria
 
 # PRÉ-CONDIÇÕES
-1. (Pré-condições 1)
+1. [Cadastrar aluno](https://github.com/lucasnakagawa/ERPS-2-ano/wiki/Cadastrar-aluno)
+2. [Cadastrar turma](https://github.com/lucasnakagawa/ERPS-2-ano/wiki/Cadastrar-Turma)
 
 # FLUXO PRINCIPAL
 1. (Passo 1)
