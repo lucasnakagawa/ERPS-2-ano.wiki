@@ -22,9 +22,8 @@ Insere notas das avaliações dos alunos
 9. Sistema atualiza as notas dos alunos
 
 # FLUXO ALTERNATIVOS
-- Usuário corrige a nota que foi digitado errado
-2. (Passo 2)
-3. (Passo 3)
+Fluxo alternativo - Passo 6
+- Após clicar no botão confirmar e usuáiro identificou erro, ele pode voltar e corrigir
 
 # ESTRUTURA DE DADOS
 **(Estrutura)**
