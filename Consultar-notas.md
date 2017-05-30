@@ -1,16 +1,17 @@
 # DESCRIÇÃO
-(Descrição)
+Consulta notas de avaliações e trabalhos
 
 # ATORES
-1. (ATOR 1)
-2. (ATOR 2)
+Aluno
 
 # PRÉ-CONDIÇÕES
-1. (Pré-condições 1)
+- Cadastrar aluno
+- Cadastrar professor
+- Cadastrar aluno
 
 # FLUXO PRINCIPAL
-1. (Passo 1)
-2. (Passo 2)
+1. Usuário acessa a tela de consulta de nota
+2. Sistema mostra as notas de avaliações e trabalhos
 3. (Passo 3)
 
 # FLUXO ALTERNATIVOS
@@ -26,4 +27,5 @@
 3. (Campo 3)
 
 # REGRAS DE NEGÓCIO
-(RN1) (Regra de negócio 1)
+(RN1) Validar acesso
+- Sistema não deve permitir que aluno modifica as notas
