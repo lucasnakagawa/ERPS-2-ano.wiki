@@ -17,6 +17,7 @@ Digita notas das avaliações dos alunos
 4. Sistema mostra as notas do aluno selecionado
 5. Usuário digita notas das avaliações
 6. Validar RN1 (Validar casas decimais da nota)
+7. Validar RN2 (Validar valor da nota)
 
 # FLUXO ALTERNATIVOS
 - Usuário corrige a nota que foi digitado errado
@@ -31,4 +32,7 @@ Digita notas das avaliações dos alunos
 
 # REGRAS DE NEGÓCIO
 (RN1) Validar casas decimais da nota
-- Sistema deve arredondar a nota se a nota tiver mais de duas casas decimais 
+- Sistema deve arredondar a nota se a nota tiver mais de duas casas decimais
+
+(RN2) Validar valor da nota
+- Sistema não deve permitir que a nota seja maior que dez
