@@ -1,5 +1,5 @@
 # DESCRIÇÃO
-Consulta agenda das avaliações
+Consulta a agenda das avaliações
 
 # ATORES
 Aluno
