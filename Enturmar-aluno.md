@@ -1,7 +1,3 @@
-# NOME
-
-Enturmar Aluno
-
 # DESCRIÇÃO
 
 Efetua a inclusão do aluno em uma turma.
