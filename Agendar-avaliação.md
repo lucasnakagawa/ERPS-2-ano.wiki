@@ -14,16 +14,15 @@ Agenda a avaliação
 3. Usuário seleciona data e horário desejada
 
 # FLUXO ALTERNATIVOS
-****(Fluxo alternativo)****
 1. Usuário agenda 2ª chamada
 2. (Passo 2)
 3. (Passo 3)
 
 # ESTRUTURA DE DADOS
-****(Estrutura)****
 1. (Campo 1)
 2. (Campo 2)
 3. (Campo 3)
 
 # REGRAS DE NEGÓCIO
-(RN1) (Regra de negócio 1)
+(RN1) Validar data e horário
+- Sistema não deve permitir agendamento duplicado
