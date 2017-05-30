@@ -22,7 +22,7 @@ Insere notas dos trabalhos dos alunos
 9. Sistema atualiza as notas dos alunos
 
 # FLUXO ALTERNATIVOS
-Fluxo alternativo - Passo 6
+**Fluxo alternativo - Passo 6**
 - Após clicar no botão confirmar e usuáiro identificou erro, ele pode voltar e corrigir
 
 # ESTRUTURA DE DADOS
