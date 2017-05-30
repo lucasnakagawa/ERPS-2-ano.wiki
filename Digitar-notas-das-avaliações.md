@@ -1,23 +1,25 @@
 # DESCRIÇÃO
-Digita notas das avaliações dos alunos
+Insere notas das avaliações dos alunos
 
 # ATORES
-- Funcionário da secretaria
+- Professor
 
 # PRÉ-CONDIÇÕES
 - Cadastrar aluno
 - Cadastrar turma
+- Cadastrar disciplina
 - Cadastrar professor
 
-
 # FLUXO PRINCIPAL
-1. Usuário acessa tela de digitar avaliações
-2. Sistema mostra a seleção de alunos
-3. Usuário seleciona aluno 
-4. Sistema mostra as notas do aluno selecionado
+1. Usuário acessa tela de inserir notas das avaliações
+2. Sistema mostra a seleção de turmas na qual professor dá aula
+3. Usuário seleciona a turma
+4. Sistema mostra a lista de alunos com campo de digitação
 5. Usuário digita notas das avaliações
-6. Validar RN1 (Validar casas decimais da nota)
-7. Validar RN2 (Validar valor da nota)
+6. Usuário clica no botão confirmar 
+7. Validar RN1 (Validar casas decimais da nota)
+8. Validar RN2 (Validar valor da nota)
+9. Sistema atualiza as notas dos alunos
 
 # FLUXO ALTERNATIVOS
 - Usuário corrige a nota que foi digitado errado
@@ -25,14 +27,14 @@ Digita notas das avaliações dos alunos
 3. (Passo 3)
 
 # ESTRUTURA DE DADOS
-****(Estrutura)****
-1. (Campo 1)
-2. (Campo 2)
-3. (Campo 3)
+**(Estrutura)**
+- ALUNO
+- NOTA
 
 # REGRAS DE NEGÓCIO
-(RN1) Validar casas decimais da nota
+**(RN1) Validar casas decimais da nota**
 - Sistema deve arredondar a nota se a nota tiver mais de duas casas decimais
 
-(RN2) Validar valor da nota
+**(RN2) Validar valor da nota**
+- Sistema não deve permitir que a nota seja menor que zero
 - Sistema não deve permitir que a nota seja maior que dez
