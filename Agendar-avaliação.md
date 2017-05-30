@@ -26,3 +26,4 @@ Agenda a avaliação
 # REGRAS DE NEGÓCIO
 (RN1) Validar data e horário
 - Sistema não deve permitir agendamento duplicado
+- Sistema não deve permitir agendar na data e horário passado
