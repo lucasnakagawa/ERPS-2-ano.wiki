@@ -25,7 +25,8 @@ Funcionário da secretaria
 9. Validar RN2 (Validar dependências da biblioteca)
 10. Validar RN3 (Validar dependências financeiras)
 11. Sistema fecha a tela de consulta de alunos
-12. Sistema vai atualizar a tela de enturmação 13.Sistema atualiza o total de alunos matriculados
+12. Sistema vai atualizar a tela de enturmação 
+13.Sistema atualiza o total de alunos matriculados
 
 # FLUXOS ALTERNATIVOS
 - Passo 8 (Validar limite de alunos por turma)
@@ -45,8 +46,10 @@ Funcionário da secretaria
 - Sistema deve consultar o limite de alunos por turma
 - Se o limite for ultrapassado, não permitir enturmação
 
+
 **(RN2) Validar dependências da biblioteca**
 - Sistema não deve permitir enturmação de alunos que possuem débitos na bibilioteca
+
 
 **(RN3) Validar dependências financeiras**
 - Sistema não deve permitir enturmação de alunos que possuem débitos financeiros
