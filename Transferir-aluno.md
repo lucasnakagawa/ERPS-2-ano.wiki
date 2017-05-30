@@ -22,16 +22,13 @@ Funcionário da secretaria
 11. Sistema atualiza o total de alunos matriculados
 
 # FLUXO ALTERNATIVOS
-****(Fluxo alternativo)****
 1. (Passo 1)
 2. (Passo 2)
 3. (Passo 3)
 
 # ESTRUTURA DE DADOS
-****(Estrutura)****
-1. (Campo 1)
-2. (Campo 2)
-3. (Campo 3)
+- Turma
+- Aluno
 
 # REGRAS DE NEGÓCIO
 **(RN1) Validar limite de alunos por turma**
