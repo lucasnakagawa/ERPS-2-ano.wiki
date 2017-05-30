@@ -14,9 +14,9 @@ Agenda a avaliação
 3. Usuário seleciona data e horário desejada
 
 # FLUXO ALTERNATIVOS
-1. Usuário agenda 2ª chamada
-2. (Passo 2)
-3. (Passo 3)
+- Usuário agenda 2ª chamada
+- Modificar data e horário
+- (Passo 3)
 
 # ESTRUTURA DE DADOS
 1. (Campo 1)
