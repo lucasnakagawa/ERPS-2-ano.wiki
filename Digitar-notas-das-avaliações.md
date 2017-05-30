@@ -1,21 +1,25 @@
 # DESCRIÇÃO
-(Descrição)
+Digita notas das avaliações dos alunos
 
 # ATORES
-1. (ATOR 1)
-2. (ATOR 2)
+- Funcionário da secretaria
 
 # PRÉ-CONDIÇÕES
-1. (Pré-condições 1)
+- Cadastrar aluno
+- Cadastrar turma
+- Cadastrar professor
+
 
 # FLUXO PRINCIPAL
-1. (Passo 1)
-2. (Passo 2)
-3. (Passo 3)
+1. Usuário acessa tela de digitar avaliações
+2. Sistema mostra a seleção de alunos
+3. Usuário seleciona aluno 
+4. Sistema mostra as notas do aluno selecionado
+5. Usuário digita notas das avaliações
+6. Validar RN1 (Validar casas decimais da nota)
 
 # FLUXO ALTERNATIVOS
-****(Fluxo alternativo)****
-1. (Passo 1)
+- Usuário corrige a nota que foi digitado errado
 2. (Passo 2)
 3. (Passo 3)
 
@@ -26,4 +30,5 @@
 3. (Campo 3)
 
 # REGRAS DE NEGÓCIO
-(RN1) (Regra de negócio 1)
+(RN1) Validar casas decimais da nota
+- Sistema deve arredondar a nota se a nota tiver mais de duas casas decimais 
