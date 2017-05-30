@@ -15,14 +15,15 @@ Funcionário da secretaria
 4. Sistema vai exibir alunos naquela turma
 5. Usuário seleciona consulta de alunos
 6. Sistema exibe tela de consulta de alunos daquele curso
-7. Usuário seleciona aluno(s) a serem enturmados e clica no botão enturmar
-8. Validar RN1 (Validar limite de alunos por turma)
-9. Sistema fecha a tela de consulta de alunos
-10. Sistema vai atualizar a tela de transferência
-11. Sistema atualiza o total de alunos matriculados
+7. Usuário seleciona aluno(s) a serem enturmados e clica no botão [enturmar](https://github.com/lucasnakagawa/ERPS-2-ano/wiki/Enturmar-aluno)
+8. Usuário cancela enturmação anterior e mensalidade vinculada
+9. Validar RN1 (Validar limite de alunos por turma)
+10. Sistema fecha a tela de consulta de alunos
+11. Sistema vai atualizar a tela de transferência
+12. Sistema atualiza o total de alunos matriculados
 
 # FLUXO ALTERNATIVOS
-1. (Passo 1)
+1. Gerar novas mensalidade
 2. (Passo 2)
 3. (Passo 3)
 
