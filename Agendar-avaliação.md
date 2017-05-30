@@ -27,3 +27,4 @@ Agenda a avaliação
 (RN1) Validar data e horário
 - Sistema não deve permitir agendamento duplicado
 - Sistema não deve permitir agendar na data e horário passado
+- Sistema permite o agendamento se a data atual for no mínimo 2 semanas antes da avaliação
