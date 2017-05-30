@@ -1,16 +1,17 @@
 # DESCRIÇÃO
-(Descrição)
+Consulta agenda das avaliações
 
 # ATORES
-1. (ATOR 1)
-2. (ATOR 2)
+Aluno
 
 # PRÉ-CONDIÇÕES
-1. (Pré-condições 1)
+- Cadastrar aluno
+- Cadastrar professor
+- Cadastrar aluno
 
 # FLUXO PRINCIPAL
-1. (Passo 1)
-2. (Passo 2)
+1. Usuário acessa a tela de consulta da agenda das avaliações
+2. Sistema mostra as datas da avaliações que vai ocorrer
 3. (Passo 3)
 
 # FLUXO ALTERNATIVOS
@@ -26,4 +27,5 @@
 3. (Campo 3)
 
 # REGRAS DE NEGÓCIO
-(RN1) (Regra de negócio 1)
+(RN1) Validar acesso
+- Sistema não deve permitir que aluno modifica as agendas
