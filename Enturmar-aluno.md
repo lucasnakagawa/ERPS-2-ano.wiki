@@ -6,8 +6,8 @@ Efetua a inclusão do aluno em uma turma.
 Funcionário da secretaria
 
 # PRÉ-CONDIÇÕES
-- Cadastrar Aluno
-- Cadastrar Turma
+- Cadastrar aluno
+- Cadastrar turma
 
 # FLUXO PRINCIPAL
 1. Usuário acessa a tela de enturmação
