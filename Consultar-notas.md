@@ -1,5 +1,5 @@
 # DESCRIÇÃO
-Consulta notas de avaliações e trabalhos
+Consulta as notas de avaliações e trabalhos
 
 # ATORES
 Aluno
