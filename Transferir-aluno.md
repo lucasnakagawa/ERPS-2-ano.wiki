@@ -12,7 +12,7 @@ Funcionário da secretaria
 1. Usuário acessa tela de transferência de turma
 2. Sistema mostra a seleção de turmas
 3. Usuário seleciona turma desejada
-4. Sistema vai exibir alunos já enturmados naquela turma (se houver)
+4. Sistema vai exibir alunos naquela turma
 5. Usuário seleciona consulta de alunos
 6. Sistema exibe tela de consulta de alunos daquele curso
 7. Usuário seleciona aluno(s) a serem enturmados e clica no botão enturmar
@@ -35,4 +35,4 @@ Funcionário da secretaria
 # REGRAS DE NEGÓCIO
 **(RN1) Validar limite de alunos por turma**
 - Sistema deve consultar o limite de alunos por turma
-- Se o limite for ultrapassado, o aluno vai ser transferido para próximo ano
+- Se o limite for ultrapassado, não permitir transferência
