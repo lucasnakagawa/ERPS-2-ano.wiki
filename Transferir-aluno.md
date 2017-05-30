@@ -27,6 +27,7 @@ Fluxo alternativo - Após transferência
 - Gerar novas mensalidade
 
 # ESTRUTURA DE DADOS
+**ENTURMAÇÃO**
 - TURMA ANTERIOR
 - TURMA NOVA
 - ALUNO
