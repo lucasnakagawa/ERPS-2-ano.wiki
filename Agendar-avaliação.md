@@ -1,21 +1,21 @@
 # DESCRIÇÃO
-(Descrição)
+Agenda a avaliação
 
 # ATORES
-1. (ATOR 1)
-2. (ATOR 2)
+- Professor
 
 # PRÉ-CONDIÇÕES
-1. (Pré-condições 1)
+- Cadastrar aluno
+- Cadastrar turma
 
 # FLUXO PRINCIPAL
-1. (Passo 1)
-2. (Passo 2)
-3. (Passo 3)
+1. Usuário acessa a tela de agendamento
+2. Sistema mostra calendário
+3. Usuário seleciona data e horário desejada
 
 # FLUXO ALTERNATIVOS
 ****(Fluxo alternativo)****
-1. (Passo 1)
+1. Usuário agenda 2ª chamada
 2. (Passo 2)
 3. (Passo 3)
 
