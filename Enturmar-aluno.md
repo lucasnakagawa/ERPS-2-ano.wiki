@@ -22,7 +22,7 @@ Funcionário da secretaria
 10. Validar RN3 (Validar dependências financeiras)
 11. Sistema fecha a tela de consulta de alunos
 12. Sistema vai atualizar a tela de enturmação 
-13.Sistema atualiza o total de alunos matriculados
+13. Sistema atualiza o total de alunos matriculados
 
 # FLUXOS ALTERNATIVOS
 - Passo 8 (Validar limite de alunos por turma)
