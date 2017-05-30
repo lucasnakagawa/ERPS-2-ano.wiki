@@ -23,13 +23,13 @@ Funcionário da secretaria
 12. Sistema atualiza o total de alunos matriculados
 
 # FLUXO ALTERNATIVOS
-1. Gerar novas mensalidade
-2. (Passo 2)
-3. (Passo 3)
+Fluxo alternativo - Após transferência
+- Gerar novas mensalidade
 
 # ESTRUTURA DE DADOS
-- Turma
-- Aluno
+- TURMA ANTERIOR
+- TURMA NOVA
+- ALUNO
 
 # REGRAS DE NEGÓCIO
 **(RN1) Validar limite de alunos por turma**
