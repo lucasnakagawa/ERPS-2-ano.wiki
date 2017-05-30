@@ -18,7 +18,8 @@ Funcionário da secretaria
 7. Usuário seleciona aluno(s) a serem enturmados e clica no botão enturmar
 8. Validar RN1 (Validar limite de alunos por turma)
 9. Sistema fecha a tela de consulta de alunos
-10. Sistema vai atualizar a tela de enturmação 13.Sistema atualiza o total de alunos matricula
+10. Sistema vai atualizar a tela de transferência
+13.Sistema atualiza o total de alunos matriculados
 
 # FLUXO ALTERNATIVOS
 ****(Fluxo alternativo)****
