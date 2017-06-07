@@ -24,6 +24,8 @@ Agenda a avaliação
 - Após clicar no botão confirmar e usuáiro identificou erro, ele pode voltar e corrigir
 
 # ESTRUTURA DE DADOS
+- DATA
+- HORA
 
 # REGRAS DE NEGÓCIO
 **(RN1) Validar data e horário**
